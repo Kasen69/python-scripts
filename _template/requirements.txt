@@ -1,0 +1,2 @@
+# Add third-party dependencies here (one per line, e.g., requests>=2.31).
+# Delete this file if the script relies only on the Python standard library.
